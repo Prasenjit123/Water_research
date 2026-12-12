@@ -1,0 +1,15 @@
+# Equal-weight ensemble update — change and verification notes
+
+## Changes from the previous corrected implementation
+- C15 (settings and validation): adds ENS-Mean with fixed weights 0.25 for RNN, GRU, GRU-LSTM and Bi-GRU. Existing hyperparameter searches remain unchanged. Store the actual winning configurations' validation predictions per predetermined search seed; compute ensemble predictions in mg/L and score each seed separately. Select the regional candidate by mean validation R² among the four architectures and ENS-Mean. The nine baselines are not selection candidates. Save ensemble_selection_predictions.csv and freeze choices and weights in frozen_selection.json before test evaluation. No new fitted parameters or extra training.
+- C16 (final evaluation): use final constituent predictions for matching state, station code, year, extrema type, split, run and seed. Reject missing or duplicate keys and inconsistent observed DO. Calculate MSE, RMSE, R², IA and PBIAS from averaged predictions and then summarize per-run metrics. Report total constituent parameters, not zero total parameters (zero additional parameters). No independent ensemble loss curve. Include ENS-Mean in all results and completeness assertions. Use a new output directory prefix to avoid overwriting earlier results by default.
+
+## Unchanged
+Data loading, schema checks, descriptive statistics, preprocessing and architecture-definition notebook code cells are byte-for-byte identical after stripping outer whitespace. Original grids, single-step inputs, all 16 fitted model variants, seed schedules, scaling, metric definitions and early-stopping settings retained. There are 14 manuscript methods and three optional exploratory methods; 17 evaluated methods when all are enabled.
+
+## Verification performed
+- Python syntax and notebook schema validated; executable notebook cells match the standalone script.
+- All-state SMOKE run on the supplied corrected local CSV completed on Keras with PyTorch backend (TensorFlow unavailable locally). 4,352 predictions, 153 metric rows, 256 final ensemble predictions, 32 ensemble selection predictions, 42 manuscript test-summary rows and three selected regional results.
+- Recomputed exported means using explicit identifiers, matching each ensemble prediction within absolute tolerance 1e-12. Recomputed ensemble validation scores and verified frozen regional selection. Runtime assertions also check that ensemble MSE does not exceed mean constituent MSE.
+- Separate reduced UP-only test (temporary copy, two hidden-size choices and two search/final seeds, exploratory models off) verified correct winning-configuration prediction caching, repeat alignment and mean validation selection, including 160 final ensemble records. Delivered defaults were not changed by this test.
+- Full-duration training and actual Google Colab TensorFlow execution were not performed. No performance claims follow from SMOKE. The previously inspected 2020 holdout is retrospective, not an untouched external validation set. Equal averaging may be worse than the best individual architecture; no superiority is guaranteed.
