@@ -1,0 +1,7 @@
+# Preserve data and exact audited source bytes across platforms.
+*.csv -text
+*.py -text
+*.ipynb -text
+*.txt -text
+*.json -text
+*.md -text

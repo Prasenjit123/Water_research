@@ -1,0 +1,15 @@
+# Linux/WSL2, Python 3.12 recommended; GPU driver required.
+# Versions used in user's V6 Bihar run; V3 archived software versions differ.
+tensorflow[and-cuda]==2.21.0
+keras==3.13.2
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openpyxl
+ipython
+jupyterlab
+ipykernel
+# Optional only for private Kaggle checkpoint backup:
+# kagglehub

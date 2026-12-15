@@ -1,0 +1,167 @@
+[
+  {
+    "state": "Uttar Pradesh",
+    "report_sha256": "7af5f740731f85f7632220a520f6ec727bb3fe55142e84eeb693bc711f33f685",
+    "manifest": {
+      "state": "Uttar Pradesh",
+      "mode": "FULL",
+      "execution_plan": {
+        "status": "exact SMOKE preflight passed, not proof of FULL equivalence",
+        "devices": [
+          "Tesla T4",
+          "Tesla T4"
+        ]
+      },
+      "scheduled_devices": [
+        "0",
+        "1"
+      ],
+      "retrospective_2020": true,
+      "source_dataset_sha256": "ebbdf8d833d175452860ce2defcade1564288d2a614e71178c72e393db7f6001",
+      "v3_archive_sha256": "9539a43dedb4a557585bcc511c0b8bdef3fed5355e398f407ad83a2c8b196dd2",
+      "v6_archive_sha256": "ef7b26f302a611d2f7f6d7fbcf8e65335e536a8f34ca459a177a3cf6f725ed4f",
+      "calibration_directory": "calibration_bsod1ekz",
+      "sacre_directory": "sacre_953voso2",
+      "proposed_model": "SA-CRE",
+      "source_hashes": {
+        "run_pipeline.py": "27714c8abd83f823bab3d638e709f3904b95594fb692a651336d26b14b1d1ee4",
+        "benchmark_v3.py": "a3a01cb967895c4718397abd5739caf6ac99aefac73afa1cc5e8f122dcc0e1a3",
+        "diversity_recurrent.py": "56ef80545a90c47ea4f8eeda5a41f222db92ad7d60c9d23139dca9643b8d0ee9",
+        "v7_calibration.py": "3422e6bf091a924f2c8b3f738f183da65ab18d41a5103ba4a8cc1da10099910c",
+        "sacre_calibration.py": "5a1471f80012cc6744f4bd25b1962ceda3fa43e051234181d53403d8cde49146",
+        "optimized_execution.py": "3ab5503bb97d59cc17b3bb7f7263135d32b048148a46acc4d2612a51f4a7bd7d"
+      },
+      "execution_environment": {
+        "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+        "packages": {
+          "keras": "3.13.2",
+          "tensorflow": "2.21.0",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.6.1",
+          "scipy": "1.16.3"
+        },
+        "cpu": false,
+        "gpu_types_and_driver": [
+          "Tesla T4, 580.178.04",
+          "Tesla T4, 580.178.04"
+        ]
+      },
+      "comparison": "V3 independently tuned benchmarks, V6/V7 ablations, SA-CRE 36-candidate temporal calibration, and history controls"
+    },
+    "prediction_rows": 100,
+    "max_prediction_difference": 1.7763568394002505e-15,
+    "source_and_dataset_match": true
+  },
+  {
+    "state": "Bihar",
+    "report_sha256": "2b9addc30b52a4c4bc55148b1b6684f2a7e987f64504964d26df22cc2effe00a",
+    "manifest": {
+      "state": "Bihar",
+      "mode": "FULL",
+      "execution_plan": {
+        "status": "exact SMOKE preflight passed, not proof of FULL equivalence",
+        "devices": [
+          "Tesla T4",
+          "Tesla T4"
+        ]
+      },
+      "scheduled_devices": [
+        "0",
+        "1"
+      ],
+      "retrospective_2020": true,
+      "source_dataset_sha256": "ebbdf8d833d175452860ce2defcade1564288d2a614e71178c72e393db7f6001",
+      "v3_archive_sha256": "dafcd6e24697224d2ae458e7bb9a46595a11e7bd3934d07fe7bd02aba8ab9c94",
+      "v6_archive_sha256": "7da5ddb95927e4d866e26526d5cfee88d664dd7074adf1e8c60630cdf6411dc2",
+      "calibration_directory": "calibration_i4wj1mcj",
+      "sacre_directory": "sacre_kpozxv8y",
+      "proposed_model": "SA-CRE",
+      "source_hashes": {
+        "benchmark_v3.py": "a3a01cb967895c4718397abd5739caf6ac99aefac73afa1cc5e8f122dcc0e1a3",
+        "v7_calibration.py": "3422e6bf091a924f2c8b3f738f183da65ab18d41a5103ba4a8cc1da10099910c",
+        "sacre_calibration.py": "5a1471f80012cc6744f4bd25b1962ceda3fa43e051234181d53403d8cde49146",
+        "optimized_execution.py": "3ab5503bb97d59cc17b3bb7f7263135d32b048148a46acc4d2612a51f4a7bd7d",
+        "run_pipeline.py": "27714c8abd83f823bab3d638e709f3904b95594fb692a651336d26b14b1d1ee4",
+        "diversity_recurrent.py": "56ef80545a90c47ea4f8eeda5a41f222db92ad7d60c9d23139dca9643b8d0ee9"
+      },
+      "execution_environment": {
+        "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+        "packages": {
+          "keras": "3.13.2",
+          "tensorflow": "2.21.0",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.6.1",
+          "scipy": "1.16.3"
+        },
+        "cpu": false,
+        "gpu_types_and_driver": [
+          "Tesla T4, 580.178.04",
+          "Tesla T4, 580.178.04"
+        ]
+      },
+      "comparison": "V3 independently tuned benchmarks, V6/V7 ablations, SA-CRE 36-candidate temporal calibration, and history controls"
+    },
+    "prediction_rows": 100,
+    "max_prediction_difference": 1.7763568394002505e-15,
+    "source_and_dataset_match": true
+  },
+  {
+    "state": "West Bengal",
+    "report_sha256": "3a71bcaccd15bdd29e104c6a4bb85513e1f7bb8eed617b1e5f8563b1c640b3a2",
+    "manifest": {
+      "state": "West Bengal",
+      "mode": "FULL",
+      "execution_plan": {
+        "status": "exact SMOKE preflight passed, not proof of FULL equivalence",
+        "devices": [
+          "Tesla T4",
+          "Tesla T4"
+        ]
+      },
+      "scheduled_devices": [
+        "0",
+        "1"
+      ],
+      "retrospective_2020": true,
+      "source_dataset_sha256": "ebbdf8d833d175452860ce2defcade1564288d2a614e71178c72e393db7f6001",
+      "v3_archive_sha256": "3e45b80d0b62706d582a0d3659d89c5561f8cee7433d1898fa389a89f347d43d",
+      "v6_archive_sha256": "fc6cd13ec16ca5787a644e3347a6c3a9027743e1439bfaf272d57039172fe05a",
+      "calibration_directory": "calibration_mo1kqyn1",
+      "sacre_directory": "sacre_m3tfqxa3",
+      "proposed_model": "SA-CRE",
+      "source_hashes": {
+        "v7_calibration.py": "3422e6bf091a924f2c8b3f738f183da65ab18d41a5103ba4a8cc1da10099910c",
+        "run_pipeline.py": "27714c8abd83f823bab3d638e709f3904b95594fb692a651336d26b14b1d1ee4",
+        "sacre_calibration.py": "5a1471f80012cc6744f4bd25b1962ceda3fa43e051234181d53403d8cde49146",
+        "diversity_recurrent.py": "56ef80545a90c47ea4f8eeda5a41f222db92ad7d60c9d23139dca9643b8d0ee9",
+        "benchmark_v3.py": "a3a01cb967895c4718397abd5739caf6ac99aefac73afa1cc5e8f122dcc0e1a3",
+        "optimized_execution.py": "3ab5503bb97d59cc17b3bb7f7263135d32b048148a46acc4d2612a51f4a7bd7d"
+      },
+      "execution_environment": {
+        "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+        "packages": {
+          "keras": "3.13.2",
+          "tensorflow": "2.21.0",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.6.1",
+          "scipy": "1.16.3"
+        },
+        "cpu": false,
+        "gpu_types_and_driver": [
+          "Tesla T4, 580.178.04",
+          "Tesla T4, 580.178.04"
+        ]
+      },
+      "comparison": "V3 independently tuned benchmarks, V6/V7 ablations, SA-CRE 36-candidate temporal calibration, and history controls"
+    },
+    "prediction_rows": 120,
+    "max_prediction_difference": 1.7763568394002505e-15,
+    "source_and_dataset_match": true
+  }
+]

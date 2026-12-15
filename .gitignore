@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+Ganga_DO_experiments/
+*_checkpoint_snapshot.zip

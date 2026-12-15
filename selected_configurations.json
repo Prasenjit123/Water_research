@@ -1,0 +1,140 @@
+[
+  {
+    "state": "Uttar Pradesh",
+    "selection": {
+      "state": "Uttar Pradesh",
+      "mode": "FULL",
+      "base_config": {
+        "h": 50,
+        "batch": 8,
+        "beta": 0.5,
+        "epochs": 150
+      },
+      "base_config_index": 5,
+      "config_index": 2,
+      "config": {
+        "eta": 0.5,
+        "penalty": 0.25,
+        "mode": "separate",
+        "k": 4
+      },
+      "parameters": {
+        "category": {
+          "MIN_MAX": {
+            "center": 9.749498144388198,
+            "bias": 0.16400092780590064,
+            "slope": 0.19346574845656817
+          },
+          "MAX_MIN": {
+            "center": 6.917995281815529,
+            "bias": -0.008997640907764448,
+            "slope": 0.8228422727333368
+          }
+        },
+        "station_offsets": {
+          "1046|MAX_MIN": 0.3052160767054909,
+          "1046|MIN_MAX": 0.04487281666812484,
+          "1062|MAX_MIN": -0.01597444268635221,
+          "1062|MIN_MAX": -0.29704786595135013,
+          "1067|MAX_MIN": -0.26302002383673373,
+          "1067|MIN_MAX": 0.24320620123234427,
+          "1070|MAX_MIN": 0.04375361581372881,
+          "1070|MIN_MAX": -0.349845895021235,
+          "1146|MAX_MIN": -0.06997522599613372,
+          "1146|MIN_MAX": 0.3588147430721159
+        }
+      },
+      "CV_MSE": 1.0353074097801405,
+      "retrospective_2020": true
+    }
+  },
+  {
+    "state": "Bihar",
+    "selection": {
+      "state": "Bihar",
+      "mode": "FULL",
+      "base_config": {
+        "h": 50,
+        "batch": 8,
+        "beta": 0.0,
+        "epochs": 50
+      },
+      "base_config_index": 0,
+      "config_index": 9,
+      "config": {
+        "eta": 0.75,
+        "penalty": 0.25,
+        "mode": "separate",
+        "k": null
+      },
+      "parameters": {
+        "category": {
+          "MIN_MAX": {
+            "center": 9.204710559844969,
+            "bias": 0.26646708011627174,
+            "slope": 0.05841884634828809
+          },
+          "MAX_MIN": {
+            "center": 7.123849079012871,
+            "bias": -0.48663680925965314,
+            "slope": 0.5913648589461619
+          }
+        },
+        "station_offsets": {}
+      },
+      "CV_MSE": 1.1549131844806781,
+      "retrospective_2020": true
+    }
+  },
+  {
+    "state": "West Bengal",
+    "selection": {
+      "state": "West Bengal",
+      "mode": "FULL",
+      "base_config": {
+        "h": 50,
+        "batch": 8,
+        "beta": 0.0,
+        "epochs": 150
+      },
+      "base_config_index": 1,
+      "config_index": 1,
+      "config": {
+        "eta": 0.5,
+        "penalty": 0.25,
+        "mode": "separate",
+        "k": 2
+      },
+      "parameters": {
+        "category": {
+          "MIN_MAX": {
+            "center": 8.708050296207269,
+            "bias": 0.10639151856303213,
+            "slope": 0.9868611622809638
+          },
+          "MAX_MIN": {
+            "center": 3.989420865476131,
+            "bias": 0.15112290059526765,
+            "slope": 0.8000443972492775
+          }
+        },
+        "station_offsets": {
+          "1052|MAX_MIN": -0.3909257283603515,
+          "1052|MIN_MAX": -0.42037386317814046,
+          "1053|MAX_MIN": -0.002046802361972642,
+          "1053|MIN_MAX": -0.5943362997925132,
+          "1054|MAX_MIN": 0.12250295643182474,
+          "1054|MIN_MAX": 0.5471426255374883,
+          "1080|MAX_MIN": 0.6100949219911596,
+          "1080|MIN_MAX": 0.4284589228706502,
+          "1470|MAX_MIN": -0.2794115987243271,
+          "1470|MIN_MAX": -0.38806322370087143,
+          "1472|MAX_MIN": -0.06021374897633317,
+          "1472|MIN_MAX": 0.4271718382633865
+        }
+      },
+      "CV_MSE": 0.6762966102602846,
+      "retrospective_2020": true
+    }
+  }
+]
