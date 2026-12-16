@@ -1,4 +1,4 @@
-# Station-Aware Calibrated Recurrent Ensemble for Dissolved Oxygen Estimation
+# Dissolved Oxygen Estimation in the Ganges River: A Station-Aware Recurrent Ensemble Approach
 
 This repository provides the complete implementation and reproducibility materials for **SA-CRE**, a region-specific recurrent ensemble for estimating annual dissolved oxygen (DO) extrema in the Ganges River across Uttar Pradesh, Bihar and West Bengal. The scientific implementation is frozen at C38 (V8), the version used in the three reported FULL experiments.
 
